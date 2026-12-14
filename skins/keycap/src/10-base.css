@@ -140,7 +140,7 @@ header.MuiAppBar-root:not(:has(.dashboard-appBar)) .MuiToolbar-root .MuiIconButt
 header.MuiAppBar-root .MuiIconButton-root:has(.MuiAvatar-root):not(#x#y) { border: 0 !important; background: none !important; box-shadow: none !important; width: 44px; height: 44px; }
 header.MuiAppBar-root .MuiAvatar-root { width: 40px; height: 38px; border: 2px solid var(--k-rule); border-radius: 10px; box-shadow: 0 4px 0 var(--k-edge); box-sizing: border-box; }
 header.MuiAppBar-root .MuiIconButton-root:active .MuiAvatar-root { translate: 0 4px; box-shadow: none; }
-header.MuiAppBar-root [data-kefin-desktop-hamburger]:not(#x#y) { left: calc(var(--k-gutter) / 2 - 21px) !important; top: 11px !important; margin: 0 !important; border-color: transparent !important; box-shadow: none !important; background: none !important; }
+header.MuiAppBar-root [data-kefin-desktop-hamburger]:not(#x#y) { left: calc(var(--k-gutter) / 2 - 21px) !important; top: 14px !important; margin: 0 !important; border-color: transparent !important; box-shadow: none !important; background: none !important; }
 @media (min-width: 900px) {
     header.MuiAppBar-root:not(:has(.dashboard-appBar)) > .MuiToolbar-root:first-child { min-height: 66px; padding-bottom: 5px; box-sizing: border-box; }
     /* a row of keys side by side; the one for this page stays down */

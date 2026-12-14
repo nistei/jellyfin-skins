@@ -4,6 +4,7 @@
 
 - Phones: the version, audio and subtitle lists open again.
 - Phones: more room around the buttons at the top.
+- The menu button next to the tabs sits level with them.
 
 ## 1.0.0
 
