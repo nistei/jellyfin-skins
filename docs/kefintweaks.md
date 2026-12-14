@@ -1,6 +1,6 @@
 # Getting a skin into KefinTweaks
 
-In a fork of [ranaldsgift/KefinTweaks](https://github.com/ranaldsgift/KefinTweaks), add this to `skins` in `scripts/skinConfig.js`, above `// Add more skins here as needed`, and open a pull request against `main`. `12` stands for Jellyfin 12 and newer.
+In a fork of [ranaldsgift/KefinTweaks](https://github.com/ranaldsgift/KefinTweaks), add this to `skins` in `scripts/skinConfig.js`, above `// Add more skins here as needed`, and open a pull request against `experimental`, where new skins land first. Keycap was requested in ranaldsgift/KefinTweaks#212. `12` stands for Jellyfin 12 and newer.
 
 ```js
             {
