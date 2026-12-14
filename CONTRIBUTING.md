@@ -42,7 +42,3 @@ To undo a bad release, delete it together with its tag and run the **Pages** wor
 2. KefinTweaks always applies a skin's first colour scheme. List the default look first; its file may contain just a comment.
 3. Add it to `README.md` with screenshots. Take them on a server without personal data.
 4. Release it as `1.0.0`. It is added to `kefintweaks.json` on the site by itself.
-
-## KefinTweaks
-
-KefinTweaks keeps its built-in skins in `scripts/skinConfig.js`. [docs/kefintweaks.md](docs/kefintweaks.md) has the entry to propose there.
