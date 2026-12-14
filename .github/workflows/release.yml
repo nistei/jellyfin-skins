@@ -1,0 +1,45 @@
+# Actions > Release > Run workflow. Releases one skin: checks it, tags <skin>-v<version>, publishes the site.
+name: Release
+on:
+  workflow_dispatch:
+    inputs:
+      skin:
+        description: Folder name under skins/
+        default: keycap
+        required: true
+      version:
+        description: Version, e.g. 1.0.0 (needs a section in the skin's CHANGELOG.md)
+        required: true
+permissions:
+  contents: read
+concurrency: release
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      SKIN: ${{ inputs.skin }}
+      VERSION: ${{ inputs.version }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - run: python3 scripts/build.py --check-release "$SKIN" "$VERSION" > notes.md
+      - run: python3 scripts/build.py
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npx --yes stylelint@18.2.0 "dist/$SKIN/*.css"
+      - run: |
+          name=$(jq -r .name "skins/$SKIN/skin.json")
+          gh release create "$SKIN-v$VERSION" --target "$GITHUB_SHA" --title "$name $VERSION" --notes-file notes.md
+  pages:
+    needs: release
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

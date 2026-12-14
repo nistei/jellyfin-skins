@@ -1,0 +1,7 @@
+{
+  "name": "Keycap",
+  "author": "nistei",
+  "description": "Paper, ink outlines and buttons that press down like keys.",
+  "jellyfin": [12],
+  "schemes": ["Day", "Night"]
+}

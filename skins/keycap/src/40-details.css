@@ -1,0 +1,141 @@
+
+/* its watchlist pages, dressed like the rest */
+.sections.watchlist .watchlist-tabs:not(#k) { gap: 0; padding: 14px 16px 18px; border: 0 !important; flex-wrap: wrap; }
+.sections.watchlist .watchlist-tabs button:not(#k#k) { margin-left: -2px; padding: 0 18px; height: 40px; box-sizing: border-box; border: 2px solid var(--k-rule) !important; border-radius: 0; background: var(--k-sheet) !important; color: var(--k-ink-2) !important; font-size: 15px; font-weight: 700; box-shadow: 0 5px 0 var(--k-edge); transition: translate 0.2s var(--k-ease), box-shadow 0.2s var(--k-ease), background 0.12s; }
+.sections.watchlist .watchlist-tabs button:first-child:not(#k#k) { margin-left: 0; border-radius: 10px 0 0 10px; }
+.sections.watchlist .watchlist-tabs button:last-child:not(#k#k) { border-radius: 0 10px 10px 0; }
+.sections.watchlist .watchlist-tabs button:hover:not(#k#k) { background: var(--k-blue-soft) !important; color: var(--k-ink) !important; }
+.sections.watchlist .watchlist-tabs button:active:not(#k#k) { translate: 0 5px; box-shadow: none; transition: none; }
+.sections.watchlist .watchlist-tabs button.active:not(#k#k) { z-index: 1; translate: 0 3px; background: var(--k-blue) !important; color: var(--k-on-blue) !important; border-color: var(--k-blue-edge) !important; box-shadow: 0 2px 0 var(--k-blue-edge); }
+:is(.progress-tab-header, .movie-history-header, .watchlist-header):not(#k#k), .pagination:not(#k#k) { border: 0 !important; }
+:is(.progress-card, .stat-card, .top-shows-container):not(#k#k) { background: var(--k-sheet) !important; border: 2px solid var(--k-rule) !important; border-radius: 14px; box-shadow: 5px 6px 0 var(--k-drop); -webkit-backdrop-filter: none; backdrop-filter: none; margin-right: 6px; }
+.progress-card.progress-card-completed:not(#k#k) { border-left: 7px solid var(--k-green) !important; }
+.progress-poster { border: 2px solid var(--k-rule); border-radius: 9px; box-sizing: border-box; }
+.progress-title:not(#k), .progress-percentage:not(#k) { font-weight: 800; letter-spacing: -0.015em; }
+.completion-badge:not(#k#k) { background: #2fbf74 !important; color: #12161b !important; border: 2px solid var(--k-line); border-radius: 7px; padding: 2px 7px; font-weight: 700; letter-spacing: 0; text-transform: none; }
+.progress-series .progress-bar:not(#k#k) { height: 14px; border: 2px solid var(--k-rule); border-radius: 7px; background: var(--k-sheet) !important; box-sizing: border-box; }
+.progress-bar-fill:not(#k#k) { border-radius: 0; background: var(--k-blue) !important; }
+:is(.progress-bar-completed, .progress-card-completed) :is(.progress-bar-fill, .progress-chunk.watched):not(#k#k) { background: #2fbf74 !important; }
+:is(.progress-header-stats, .watchlist-header-stats, .movie-history-stats):not(#k#k) { padding: 7px 12px; border: 2px solid var(--k-hair) !important; border-radius: 8px; background: none !important; font-weight: 600; }
+:is(.pagination-btn, .layout-toggle-btn, .sections.watchlist .nav-button):not(#k#k) { height: 38px; min-width: 40px; border: 2px solid var(--k-rule) !important; border-radius: 9px; background: var(--k-sheet) !important; color: var(--k-ink) !important; box-shadow: 0 4px 0 var(--k-edge); font-weight: 700; transition: translate 0.2s var(--k-ease), box-shadow 0.2s var(--k-ease), background 0.12s; }
+:is(.pagination-btn, .layout-toggle-btn, .sections.watchlist .nav-button):hover:not(.disabled, #k#k) { background: var(--k-blue-soft) !important; }
+:is(.pagination-btn, .layout-toggle-btn, .sections.watchlist .nav-button):active:not(.disabled, #k#k) { translate: 0 4px; box-shadow: none; transition: none; }
+.pagination-btn.active:not(#k#k#k) { background: var(--k-blue) !important; color: var(--k-on-blue) !important; border-color: var(--k-blue-edge) !important; box-shadow: 0 4px 0 var(--k-blue-edge); }
+.pagination-btn.disabled:not(#k#k#k) { opacity: 0.4; box-shadow: none; translate: 0 3px; }
+.action-link:not(#k) { font-weight: 700; }
+.search-input:not(#k#k) { border: 2px solid var(--k-rule) !important; border-radius: 10px; background: var(--k-sheet) !important; color: var(--k-ink) !important; box-shadow: inset 0 3px 0 var(--k-sunk); }
+.search-input:focus:not(#k#k) { border-color: var(--k-blue) !important; box-shadow: 0 0 0 3px var(--k-blue-soft); }
+.search-input::placeholder, .search-input-wrapper .search-icon:not(#k) { color: var(--k-ink-3) !important; }
+:is(.sort-button, .show-all-btn, .movie-action-btn, .cancel-btn, .kefin-config-button):not(#k#k) { border: 2px solid var(--k-rule) !important; border-radius: 9px; background: var(--k-sheet) !important; color: var(--k-ink) !important; box-shadow: 0 4px 0 var(--k-edge); font-weight: 700; transition: translate 0.2s var(--k-ease), box-shadow 0.2s var(--k-ease), background 0.12s; }
+:is(.sort-button, .show-all-btn, .movie-action-btn, .cancel-btn, .kefin-config-button):hover:not(#k#k) { background: var(--k-blue-soft) !important; }
+:is(.sort-button, .show-all-btn, .movie-action-btn, .cancel-btn, .kefin-config-button):active:not(#k#k) { translate: 0 4px; box-shadow: none; transition: none; }
+:is(.movie-card, .stats-chart-card, .stats-list-card):not(#k#k) { background: var(--k-sheet) !important; border: 2px solid var(--k-rule) !important; border-radius: 14px; box-shadow: 5px 6px 0 var(--k-drop); -webkit-backdrop-filter: none; backdrop-filter: none; }
+
+/* the charts are drawn in white; flipping them keeps the hues (not needed at night) */
+:is(.stats-chart-card, .sections.watchlist) canvas { filter: var(--k-chart, invert(1) hue-rotate(180deg)); }
+
+/* the breadcrumb */
+.kefinTweaks-breadcrumbs-wrapper:not(#k#k), .kefinTweaks-breadcrumbs-wrapper:hover:not(#k#k) { height: 34px; min-height: 0; margin: 0; padding: 0 5px !important; box-sizing: border-box; border-radius: 8px !important; background: var(--k-sheet) !important; -webkit-backdrop-filter: none; backdrop-filter: none; }
+@media (min-width: 900px) { .kefinTweaks-breadcrumbs-wrapper:has(.kefinTweaks-breadcrumb-element):not([style*="display: none"], #k#k) { display: flex !important; align-items: center; } }
+.kefinTweaks-breadcrumbs:not(#k) { display: flex; align-items: center; margin: 0; padding: 0 6px !important; font-size: 13px; line-height: 1; }
+.kefinTweaks-breadcrumbs > span { line-height: 1; }
+.kefinTweaks-breadcrumbs-wrapper *:not(#k#k) { color: var(--k-ink) !important; text-shadow: none !important; opacity: 1; }
+.kefinTweaks-breadcrumbs-wrapper :is(a, button, .kefinTweaks-breadcrumb-element):hover:not(#k#k) { color: var(--k-blue) !important; }
+/* labels in the palette menu */
+.dialog .selectContainer > label:not(#k#k), [data-modal-id="appearance-popover"] label:not(#k#k) { color: var(--k-ink-2) !important; }
+/* the small tools next to a row's title: plain icons, only the hover shows a surface */
+.sectionTitleContainer :is(.section-controls button, .section-controls-inline button, .section-refresh-button, .section-configure-button, .section-view-carousel-btn, .section-controls-more):not(.section-controls-more-item, #k#k#k) {
+    width: 32px; height: 32px; min-width: 0; margin: 0 1px !important; padding: 0 !important; display: inline-flex; align-items: center; justify-content: center;
+    border: 0 !important; border-radius: 8px !important; box-shadow: none !important; background: none !important; color: var(--k-ink-3) !important; translate: none !important;
+}
+.sectionTitleContainer :is(.section-controls button, .section-controls-inline button, .section-refresh-button, .section-configure-button, .section-view-carousel-btn, .section-controls-more):hover:not(.section-controls-more-item, #k#k#k) { background: var(--k-blue-soft) !important; color: var(--k-blue) !important; }
+.sectionTitleContainer :is(.section-controls, .section-controls-inline) button:not(#k#k#k) :is(.material-icons, svg) { color: inherit !important; font-size: 19px; }
+/* the home / discover switch at the left edge */
+@media (min-width: 900px) {
+    #kefin-home-category-rail .kefin-home-category-rail:is(:hover, :focus-within):not(#k) { background: var(--k-sheet) !important; border: 2px solid var(--k-rule); border-left: 0; border-radius: 0 13px 13px 0; box-shadow: 4px 5px 0 var(--k-drop); }
+}
+
+/* ───────── Dashboard details ───────── */
+.MuiButton-outlined:not(#k#k) { background: var(--k-sheet); border: 2px solid var(--k-rule) !important; border-radius: 10px; color: var(--k-ink); box-shadow: 0 4px 0 var(--k-edge); transition: translate 0.2s var(--k-ease), box-shadow 0.2s var(--k-ease), background 0.12s; }
+.MuiButton-outlined:hover:not(#k#k) { background: var(--k-blue-soft); }
+.MuiButton-outlined:active:not(#k#k) { translate: 0 4px; box-shadow: none; transition: none; }
+.MuiButton-outlinedError:not(#k#k) { color: var(--k-red); }
+div:has(> div > svg[data-testid="SearchIcon"]):has(> .MuiInputBase-root):not(#k) { background: var(--k-sheet); border: 2px solid var(--k-rule); border-radius: 10px; box-shadow: inset 0 3px 0 var(--k-sunk); box-sizing: border-box; }
+div:has(> div > svg[data-testid="SearchIcon"]):has(> .MuiInputBase-root):focus-within:not(#k) { border-color: var(--k-blue); box-shadow: 0 0 0 3px var(--k-blue-soft); }
+.MuiDrawer-paper > .MuiList-root:first-child { padding-top: 8px; }
+
+/* touch: the single play key on a picture, set in from the corner */
+button.cardOverlayButton-br:not(.cardOverlayFab-primary):not(#x#y) { left: auto !important; right: 8px !important; bottom: 12px !important; width: 38px !important; height: 34px !important; padding: 0 !important; align-items: center; }
+button.cardOverlayButton-br:not(#x#y)::after { content: ""; position: absolute; inset: -8px -8px -12px; }
+.cardScalable:has(.itemProgressBar) > button.cardOverlayButton-br:not(.cardOverlayFab-primary):not(#x#y) { bottom: 27px !important; }
+
+/* ───────── List pages (an actor's films, a genre, a collection list): toolbar ───────── */
+.itemsViewSettingsContainer { justify-content: flex-start !important; gap: 10px; padding: 18px 0 20px !important; }
+.itemsViewSettingsContainer .paging { margin-right: 6px; }
+.itemsViewSettingsContainer .listPaging { font-family: var(--k-mono, inherit); font-size: 14px; color: var(--k-ink-2); }
+.itemsViewSettingsContainer > button:not(#x) {
+    height: 38px; min-width: 42px; margin: 0 !important; padding: 0 14px !important; box-sizing: border-box; align-items: center; justify-content: center;
+    background: var(--k-sheet) !important; color: var(--k-ink) !important; border: 2px solid var(--k-rule) !important; border-radius: 10px !important; box-shadow: 0 5px 0 var(--k-edge) !important;
+    font-size: 15px; font-weight: 600; transition: translate 0.2s var(--k-ease), box-shadow 0.2s var(--k-ease), background 0.12s !important;
+}
+.itemsViewSettingsContainer > button.paper-icon-button-light:not(#x) { width: 42px; padding: 0 !important; }
+.itemsViewSettingsContainer > button.hide:not(#x) { display: none !important; }
+.itemsViewSettingsContainer > button:hover:not(#x) { background: var(--k-blue-soft) !important; }
+.itemsViewSettingsContainer > button.btnPlay:not(#x#y) { background: var(--k-blue) !important; color: var(--k-on-blue) !important; border-color: var(--k-blue-edge) !important; box-shadow: 0 5px 0 var(--k-blue-edge) !important; }
+.itemsViewSettingsContainer > button.btnPlay:hover:not(#x#y) { background: var(--k-blue-lit) !important; }
+.itemsViewSettingsContainer > button:active:not(#x#y#z) { translate: 0 5px !important; box-shadow: none !important; transition: none !important; }
+.itemsViewSettingsContainer > button .material-icons:not(#x) { width: auto; height: auto; margin: 0; font-size: 20px !important; }
+.itemsViewSettingsContainer .btnSortText + .material-icons:not(#x) { margin-left: 6px; }
+
+/* cast: room between the circles and above the names */
+:is(#castContent, #guestCastContent) .card:not(#x) { width: clamp(138px, 11.5vw, 190px) !important; padding: 0 !important; }
+:is(#castContent, #guestCastContent) .cardBox:not(#x) { margin-left: 0 !important; margin-right: 24px !important; }
+:is(#castContent, #guestCastContent) .cardScalable:not(#x) { width: 100% !important; height: auto !important; min-width: 0; margin-bottom: 12px !important; }
+:is(#castContent, #guestCastContent) .cardBox > .cardText:first-of-type, :is(#castContent, #guestCastContent) .cardTextStack { margin-top: 14px; }
+:is(#castContent, #guestCastContent) .cardText:not(#x) { margin-inline: -9px; padding-inline: 0; }
+
+/* ───────── Burger and the menu behind it ───────── */
+/* on desktop the burger is a plain icon, so it changes colour and stays where it is */
+header.MuiAppBar-root [data-kefin-desktop-hamburger]:is(:hover, :focus-visible):not(#x#y#z) { background: var(--k-blue-soft) !important; color: var(--k-blue) !important; }
+header.MuiAppBar-root [data-kefin-desktop-hamburger]:active:not(#x#y#z) { translate: none !important; box-shadow: none !important; background: var(--k-blue) !important; color: var(--k-on-blue) !important; }
+header.MuiAppBar-root [data-kefin-desktop-hamburger] .MuiTouchRipple-root { display: none; }
+
+.MuiDrawer-paper .MuiList-root:not(#k) { padding: 6px 10px; }
+.MuiDrawer-paper .MuiBox-root > .MuiList-root:first-child:not(#k) { padding-top: 12px; }
+.MuiDrawer-paper .MuiListItemButton-root:not(#k) { width: auto; min-height: 44px; margin: 0 0 3px; padding: 6px 12px; box-sizing: border-box; border: 2px solid transparent; border-radius: 10px; color: var(--k-ink); transition: background 0.12s; }
+.MuiDrawer-paper .MuiListItemButton-root:not(#k) :is(.MuiListItemText-primary, .MuiListItemIcon-root, .MuiSvgIcon-root) { color: inherit !important; }
+.MuiDrawer-paper .MuiListItemButton-root:not(#k) .MuiListItemText-primary { font-weight: 600; }
+.MuiDrawer-paper .MuiListItemButton-root:not(#k) .MuiListItemIcon-root { min-width: 38px; }
+.MuiDrawer-paper .MuiListItemButton-root:not(#k) > .MuiListItemText-root:first-child { padding-left: 38px; }
+.MuiDrawer-paper .MuiListItemButton-root:is(:hover, .Mui-focusVisible):not(#k) { background: var(--k-blue-soft) !important; color: var(--k-blue); }
+.MuiDrawer-paper .MuiListItemButton-root.Mui-selected:not(#k#k) { background: var(--k-blue) !important; border-color: var(--k-blue-edge); color: var(--k-on-blue) !important; box-shadow: 0 4px 0 var(--k-blue-edge); margin-bottom: 8px; }
+/* the server's name on top */
+.MuiDrawer-paper .MuiListItemButton-root:has(img):not(#k) { padding-block: 10px; margin-bottom: 8px; }
+.MuiDrawer-paper .MuiListItemButton-root:has(img):not(#k) .MuiListItemIcon-root { min-width: 54px; }
+.MuiDrawer-paper .MuiListItemButton-root:has(img):not(#k) .MuiListItemText-primary { font-size: 18px; font-weight: 700; color: var(--k-ink) !important; }
+.MuiDrawer-paper .MuiListItemText-secondary:not(#k) { color: var(--k-ink-3) !important; font-family: var(--k-mono); font-size: 13px; }
+.MuiDrawer-paper .MuiListSubheader-root:not(#k) { padding: 6px 12px 4px; line-height: 1.6; background: var(--k-sheet); color: var(--k-ink-3) !important; font-family: var(--k-mono); font-size: 13px; }
+.MuiDrawer-paper .MuiDivider-root:not(#k) { margin: 6px 22px; border: 0; border-top: 2px dashed var(--k-hair); }
+
+/* a user without a picture */
+.MuiAvatar-root.MuiAvatar-colorDefault:not(#k#k) { background: var(--k-blue-soft) !important; color: var(--k-blue) !important; }
+.MuiAvatar-root.MuiAvatar-colorDefault:not(#k#k) svg { color: inherit !important; }
+
+/* row titles that link somewhere start where the others do */
+.sectionTitleContainer .sectionTitle-link:not(#k) { margin-left: 0 !important; padding-left: 0 !important; }
+
+/* watch progress on library posters, the same bar as in the home rows */
+.itemLinearProgress:not(#k) { position: absolute; left: 9px; right: 9px; bottom: 9px; width: auto; height: 9px; box-sizing: border-box; border: 2px solid var(--k-line); border-radius: 5px; background: #fbfcfc !important; }
+.itemLinearProgress:not(#k) .MuiLinearProgress-bar { background: #4b4bf5 !important; border-radius: 0; }
+
+/* Jellyfin paints the library's name into the middle of its own pictures: keep it in view.
+   "Custom Media Covers" (KefinTweaks) uses pictures without text, those keep the higher crop. */
+:root:not(:has(link[href*="custom-media-covers"])) [data-section-id="my-media"] .card .cardContent:not(#x#y) { background-position: 50% 48% !important; }
+[data-section-id="my-media"] .card { max-width: max(50%, 660px); }
+
+/* keys on a picture stay clear of the progress bar; on touch the play key goes to the corner here too */
+.card:has(:is(.itemLinearProgress, .itemProgressBar)) div.cardOverlayButton-br:not(#x#y) { padding-bottom: 27px !important; }
+.layout-mobile div.cardOverlayButton-br { justify-content: flex-end; padding-inline: 8px !important; }
+
+/* the home page without a spotlight on top */
+.homeSectionsContainer > .verticalSection:first-child { margin-top: 22px; }

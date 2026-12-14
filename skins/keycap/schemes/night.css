@@ -1,0 +1,25 @@
+/* Keycap at night: the same page in dark. Load it after keycap.css. */
+html:root {
+    --k-paper: #10141c;
+    --k-paper-rgb: 16 20 28;
+    --k-sheet: #1c2330;
+    --k-sunk: #2b3445;
+    --k-ink: #eceae4;
+    --k-ink-2: #b3bac6;
+    --k-ink-3: #8a94a5;
+    --k-rule: #4d5a73;
+    --k-edge: #3b465b;
+    --k-line: #05070b;
+    --k-hair: #3a4559;
+    --k-grid: rgb(236 234 228 / 0.1);
+    --k-drop: rgb(0 0 0 / 0.5);
+    --k-blue: #8f8fff;
+    --k-blue-edge: #5f5fd0;
+    --k-blue-lit: #a6a6ff;
+    --k-blue-soft: #2c2f66;
+    --k-on-blue: #0b0b24;
+    --k-green: #55c284;
+    --k-red: #ff8a78;
+    --k-chart: none;
+    color-scheme: dark !important;
+}

@@ -1,0 +1,308 @@
+/* Keycap, a paper theme for Jellyfin 12 (modern layout) with KefinTweaks.
+   Ink outlines, buttons you can press, pictures that end in halftone dots.
+   The colours come from the first block; schemes/night.css only swaps those. */
+@import url("https://fonts.googleapis.com/css2?family=Grandstander:wght@500..900&family=Atkinson+Hyperlegible+Next:wght@400..800&family=Atkinson+Hyperlegible+Mono:wght@500..700&display=swap");
+
+:root {
+    --k-paper: #e6eaee;
+    --k-paper-rgb: 230 234 238;
+    --k-sheet: #fbfcfc;
+    --k-sunk: #d9dfe5;
+    --k-ink: #27303b;                /* text */
+    --k-ink-2: #4a5561;
+    --k-ink-3: #66717d;
+    --k-rule: #8b98a6;               /* outlines */
+    --k-edge: #8b98a6;               /* the side of a key */
+    --k-line: #36414e;               /* outline on top of pictures */
+    --k-hair: #c0c8d0;
+    --k-grid: rgb(39 48 59 / 0.14);
+    --k-drop: rgb(58 74 92 / 0.2);   /* hard shadow under sheets */
+    --k-blue: #3535e6;
+    --k-blue-edge: #2222a8;
+    --k-blue-lit: #4c4cf7;
+    --k-blue-soft: #e0e0fd;
+    --k-on-blue: #fff;
+    --k-amber: #ffc44d;
+    --k-green: #1b8a50;
+    --k-red: #d8402a;
+    --k-gutter: max(3.3vw, 46px);
+    --k-font: "Twemoji Country Flags", "Atkinson Hyperlegible Next", "Segoe UI", system-ui, sans-serif;
+    --k-sticker: "Twemoji Country Flags", "Grandstander", "Atkinson Hyperlegible Next", system-ui, sans-serif;
+    --k-mono: "Twemoji Country Flags", "Atkinson Hyperlegible Mono", ui-monospace, Consolas, monospace;
+    --k-dots: radial-gradient(circle at 1px 1px, var(--k-grid) 1.1px, transparent 1.6px) 0 0 / 18px 18px;
+    --k-rise: asset("rise.svg");
+    --k-ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+    color-scheme: light !important;
+}
+
+/* ───────── Jellyfin's own colour tokens ───────── */
+:root, :root[data-theme], [data-theme] {
+    --jf-palette-primary-main: var(--k-blue) !important;
+    --jf-palette-primary-light: var(--k-blue) !important;
+    --jf-palette-primary-dark: var(--k-blue-edge) !important;
+    --jf-palette-primary-contrastText: var(--k-on-blue) !important;
+    --jf-palette-primary-mainChannel: 53 53 230 !important;
+    --jf-palette-secondary-main: var(--k-blue) !important;
+    --jf-palette-secondary-contrastText: var(--k-on-blue) !important;
+    --jf-palette-secondary-mainChannel: 53 53 230 !important;
+    --jf-palette-background-default: var(--k-paper) !important;
+    --jf-palette-background-paper: var(--k-sheet) !important;
+    --jf-palette-background-defaultChannel: var(--k-paper-rgb) !important;
+    --jf-palette-text-primary: var(--k-ink) !important;
+    --jf-palette-text-secondary: var(--k-ink-2) !important;
+    --jf-palette-text-icon: var(--k-ink-2) !important;
+    --jf-palette-text-disabled: var(--k-ink-3) !important;
+    --jf-palette-action-active: var(--k-ink) !important;
+    --jf-palette-action-hover: var(--k-sunk) !important;
+    --jf-palette-action-selected: var(--k-blue-soft) !important;
+    --jf-palette-action-disabled: var(--k-ink-3) !important;
+    --jf-palette-divider: var(--k-hair) !important;
+    --jf-palette-AppBar-defaultBg: var(--k-sheet) !important;
+    --jf-palette-AppBar-transparentBg: var(--k-sheet) !important;
+    --jf-palette-Button-inheritContainedBg: var(--k-sheet) !important;
+    --jf-palette-Button-inheritContainedHoverBg: var(--k-sheet) !important;
+    --jf-palette-FilledInput-bg: var(--k-sheet) !important;
+    --jf-palette-FilledInput-hoverBg: var(--k-sheet) !important;
+    --jf-palette-SnackbarContent-bg: var(--k-line) !important;
+    --jf-palette-LinearProgress-primaryBg: var(--k-sunk) !important;
+    --jf-palette-Slider-primaryTrack: var(--k-sunk) !important;
+    --jf-palette-TableCell-border: var(--k-hair) !important;
+    --jf-palette-Tooltip-bg: #36414e !important;
+    --jf-card-borderRadius: 12px !important;
+    --kefin-card-radius: 12px !important;
+    --theme-primary-color: var(--k-blue);
+}
+
+html { background: var(--k-paper) !important; color: var(--k-ink) !important; }
+body { color: var(--k-ink) !important; }
+* { scrollbar-color: var(--k-ink-3) transparent; }
+::selection { background: var(--k-amber); color: #12161b; }
+
+/* ───────── Type ───────── */
+html body,
+html body *:not(.material-icons, [class*="material-icons"], [class*="MuiSvgIcon"], .k-none #x) { font-family: var(--k-font) !important; }
+html body :is(.sectionTitle, .sectionTitle *, .itemName, .itemName *, .parentName, .parentName *, .osdTitle, .spotlight-item-title, .formDialogHeaderTitle, .headerUsername, .spotlight-section-title *, .detailSection .tagline, h1, h2):not(.material-icons, [class*="material-icons"], [class*="MuiSvgIcon"], .k-none #x #y) {
+    font-weight: 800 !important; letter-spacing: -0.018em; text-wrap: balance;
+}
+/* the cartoon face is only for what is stuck onto a picture */
+html body :is(.spotlight-item-title, .spotlight-section-title *):not(.material-icons, [class*="material-icons"], .k-none #x #y #z) { font-family: var(--k-sticker) !important; letter-spacing: 0; }
+/* small facts are typed, like the label on a key */
+html body :is(.cardText-secondary, .cardText-secondary *, .itemMiscInfo, .itemMiscInfo *, .spotlight-metadata-row *, .indicator, .indicator *, .listItemMediaInfo, .listItemMediaInfo *, .selectLabel, .detailsGroupItem .label, .startTimeText, .endTimeText, .MuiChip-label, .kefinTweaks-breadcrumbs-wrapper *, .alphaPicker button):not(.material-icons, [class*="material-icons"], [class*="MuiSvgIcon"], .k-none #x #y) { font-family: var(--k-mono) !important; }
+
+/* ───────── Paper ───────── */
+.backgroundContainer { background: var(--k-dots), var(--k-paper) !important; }
+.backgroundContainer.withBackdrop { background: none !important; opacity: 1 !important; }
+.noBackdropTransparency .detailPageWrapperContainer { background: none !important; }
+
+/* ───────── Keys ───────── */
+:is(.mainDetailButtons > .detailButton, .spotlight-buttons-container > button:not(.spotlight-rating-container, .starRatingContainer), .spotlight-nav-button, .emby-scrollbuttons-button, .section-refresh-button, .section-configure-button, .raised, .fab, .MuiButton-contained, header .MuiButtonGroup-root .MuiButton-root, header.MuiAppBar-root:not(:has(.dashboard-appBar)) .MuiIconButton-root, .cardOverlayFab-primary, .listItemImageButton, .btnPause):not(#x) {
+    --edge: var(--k-edge);
+    background: var(--k-sheet) !important;
+    color: var(--k-ink) !important;
+    border: 2px solid var(--k-rule) !important;
+    border-radius: 10px !important;
+    box-shadow: 0 5px 0 var(--edge) !important;
+    box-sizing: border-box;
+    font-weight: 700;
+    -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+    transition: translate 0.2s var(--k-ease), box-shadow 0.2s var(--k-ease), background 0.12s !important;
+}
+:is(.mainDetailButtons > .detailButton, .spotlight-buttons-container > button:not(.spotlight-rating-container, .starRatingContainer), .spotlight-nav-button, .emby-scrollbuttons-button:not([disabled]), .section-refresh-button, .section-configure-button, .raised, .fab, .MuiButton-contained, header .MuiButtonGroup-root .MuiButton-root, header.MuiAppBar-root .MuiIconButton-root):hover:not(#x) { background: var(--k-blue-soft) !important; }
+:is(.mainDetailButtons > .detailButton, .spotlight-buttons-container > button:not(.spotlight-rating-container, .starRatingContainer), .spotlight-nav-button, .emby-scrollbuttons-button:not([disabled]), .section-refresh-button, .section-configure-button, .raised, .fab, .MuiButton-contained, header .MuiButtonGroup-root .MuiButton-root, header.MuiAppBar-root .MuiIconButton-root, .cardOverlayFab-primary, .listItemImageButton, .btnPause):active:not(#x#y) { translate: 0 5px !important; box-shadow: 0 0 0 var(--edge) !important; transition: none !important; }
+/* the one blue key: whatever starts or confirms */
+:is(.btnPlay, .button-submit, .MuiButton-containedPrimary, .cardOverlayFab-primary, .listItemImageButton, .btnPause):not(#x#y) { --edge: var(--k-blue-edge); border-color: var(--k-blue-edge) !important; background: var(--k-blue) !important; color: var(--k-on-blue) !important; }
+:is(.btnPlay, .button-submit, .MuiButton-containedPrimary, .cardOverlayFab-primary, .listItemImageButton, .btnPause):hover:not(#x#y) { background: var(--k-blue-lit) !important; }
+:is(.btnPlay, .button-submit, .cardOverlayFab-primary, .listItemImageButton, .btnPause) :is(.material-icons, svg, span):not(#x) { color: var(--k-on-blue) !important; background: none !important; }
+
+.mainDetailButtons { gap: 16px 12px; margin: 0 !important; font-size: 100% !important; flex-wrap: wrap; }
+.itemDetailPage .mainDetailButtons:not(#x) { padding: 0 0 5px !important; box-sizing: border-box; }
+:is(.mainDetailButtons > .detailButton, .spotlight-buttons-container > button:not(.btnPlay, .spotlight-rating-container, .starRatingContainer)):not(#x) {
+    width: 48px !important; height: 46px !important; min-width: 48px; margin: 0 !important; padding: 0 !important;
+    display: inline-flex; align-items: center; justify-content: center;
+}
+.mainDetailButtons > .detailButton.hide:not(#x#y) { display: none !important; }
+.mainDetailButtons .material-icons { font-size: 23px !important; width: auto; height: auto; }
+.mainDetailButtons > .btnPlay:not(.hide):not(#x#y) {
+    width: auto !important; height: 48px !important; padding: 0 24px 0 16px !important; gap: 6px;
+    display: inline-flex !important; flex-direction: row; align-items: center; justify-content: center; font-size: 17px !important; font-weight: 750 !important;
+}
+.mainDetailButtons > .btnPlay::after { content: attr(title); }
+.mainDetailButtons > .btnPlay .material-icons { font-size: 27px !important; margin: 0; }
+.mainDetailButtons > .btnPlay > span:not(.material-icons) { display: none; }
+.playstatebutton-icon-played:not(#x) { color: var(--k-green) !important; }
+.ratingbutton-icon-withrating:not(#x) { color: var(--k-red) !important; }
+.starIcon { color: var(--k-amber) !important; -webkit-text-stroke: 1px var(--k-line); }
+
+/* ───────── Bar ───────── */
+header.MuiAppBar-root:not(:has(.dashboard-appBar)) { background: var(--k-sheet) !important; border: 0 !important; border-bottom: 2px solid var(--k-rule) !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; color: var(--k-ink) !important; }
+header.MuiAppBar-root:not(:has(.dashboard-appBar)) .MuiToolbar-root { background: none !important; gap: 12px; padding-inline: var(--k-gutter) !important; color: var(--k-ink) !important; }
+header.MuiAppBar-root:not(:has(.dashboard-appBar)) .MuiToolbar-root .MuiIconButton-root:not(#x) { width: 42px; height: 38px; padding: 0; margin: 0 4px !important; }
+header.MuiAppBar-root .MuiIconButton-root:has(.MuiAvatar-root):not(#x#y) { border: 0 !important; background: none !important; box-shadow: none !important; width: 44px; height: 44px; }
+header.MuiAppBar-root .MuiAvatar-root { width: 40px; height: 38px; border: 2px solid var(--k-rule); border-radius: 10px; box-shadow: 0 4px 0 var(--k-edge); box-sizing: border-box; }
+header.MuiAppBar-root .MuiIconButton-root:active .MuiAvatar-root { translate: 0 4px; box-shadow: none; }
+header.MuiAppBar-root [data-kefin-desktop-hamburger]:not(#x#y) { left: calc(var(--k-gutter) / 2 - 21px) !important; top: 11px !important; margin: 0 !important; border-color: transparent !important; box-shadow: none !important; background: none !important; }
+@media (min-width: 900px) {
+    header.MuiAppBar-root:not(:has(.dashboard-appBar)) > .MuiToolbar-root:first-child { min-height: 66px; padding-bottom: 5px; box-sizing: border-box; }
+    /* a row of keys side by side; the one for this page stays down */
+    header.MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root:has(> a[href="#/"]) { position: relative; height: 40px; margin: 0; padding: 0; gap: 0; align-items: stretch; overflow: visible; }
+    header.MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root > .MuiButton-root { position: relative; min-width: 0; height: auto; margin: 0 0 0 -2px !important; padding: 0 16px !important; border: 2px solid var(--k-rule) !important; border-radius: 0; box-sizing: border-box; font-size: 15px; font-weight: 700; color: var(--k-ink-2) !important; background: var(--k-sheet) !important; box-shadow: 0 5px 0 var(--k-edge) !important; transition: translate 0.2s var(--k-ease), box-shadow 0.2s var(--k-ease), background 0.12s !important; }
+    header.MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root > .MuiButton-root:first-child { margin-left: 0 !important; border-radius: 10px 0 0 10px; }
+    header.MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root > .MuiButton-root:last-child { border-radius: 0 10px 10px 0; }
+    header.MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root > .MuiButton-root .MuiButton-startIcon:not(:has(img)) { display: none; }
+    header.MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root > .MuiButton-root:hover { color: var(--k-ink) !important; background: var(--k-blue-soft) !important; }
+    header.MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root > .MuiButton-root:active:not(#x#y) { translate: 0 5px; box-shadow: none !important; transition: none !important; }
+    header.MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root > :is(.MuiButton-colorPrimary, .MuiButton-root[aria-current="page"]):not(#x) { z-index: 1; translate: 0 3px; color: var(--k-on-blue) !important; background: var(--k-blue) !important; border-color: var(--k-blue-edge) !important; box-shadow: 0 2px 0 var(--k-blue-edge) !important; }
+    header.MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root > a[href="#/"] { font-size: 0; padding: 0 14px !important; }
+    header.MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root > a[href="#/"] .MuiButton-startIcon { margin: 0; }
+    header.MuiAppBar-root > .MuiToolbar-root:first-child > .MuiStack-root > a[href="#/"] img { max-height: 24px !important; max-width: 24px !important; }
+}
+header.MuiAppBar-root > .MuiToolbar-root:not(:first-child) { border-top: 2px dashed var(--k-hair); min-height: 58px; }
+header .MuiButtonGroup-root { border: 0; border-radius: 0 !important; background: none; box-shadow: none !important; overflow: visible; margin-bottom: 3px; }
+header .MuiButtonGroup-root .MuiButton-root:not(#x#y) { position: relative; margin: 0 0 0 -2px !important; min-height: 36px; border-radius: 0 !important; }
+header .MuiButtonGroup-root .MuiButton-root:first-child:not(#x#y) { margin-left: 0 !important; border-radius: 10px 0 0 10px !important; }
+header .MuiButtonGroup-root .MuiButton-root:last-child:not(#x#y) { border-radius: 0 10px 10px 0 !important; }
+header .MuiButtonGroup-root .MuiButton-root:only-child:not(#x#y) { border-radius: 10px !important; }
+.MuiButton-root { text-transform: none; font-weight: 700; letter-spacing: 0; }
+.MuiChip-root { background: var(--k-sunk) !important; color: var(--k-ink) !important; border-radius: 7px !important; font-weight: 600; }
+
+.kefinTweaks-breadcrumbs-wrapper { position: absolute !important; top: 80px; left: var(--k-gutter) !important; padding: 4px 11px !important; width: auto !important; background: var(--k-sheet) !important; border: 2px solid var(--k-rule); border-radius: 8px; font-size: 13px; font-weight: 600; color: var(--k-ink) !important; }
+.kefinTweaks-breadcrumbs-wrapper:not(:has(.kefinTweaks-breadcrumb-element)) { display: none !important; }
+.kefinTweaks-breadcrumb-element:hover { color: var(--k-blue); }
+@supports (animation-timeline: scroll()) {
+    .kefinTweaks-breadcrumbs-wrapper { animation: k-crumbs linear both; animation-timeline: scroll(root); animation-range: 0 60px; }
+    @keyframes k-crumbs { to { opacity: 0; visibility: hidden; } }
+}
+
+/* ───────── Sections ───────── */
+.sections.homeSectionsContainer { gap: 2.2rem; }
+.verticalSection { margin-bottom: 0; }
+.sectionTitle { font-size: 1.6rem; color: var(--k-ink); }
+.sectionTitleContainer { align-items: center; gap: 6px; }
+.section-controls-more { color: var(--k-ink-2) !important; }
+.sectionTitleContainer, h2.sectionTitle, .emby-scrollbuttons { position: relative; z-index: 2; }
+.emby-scrollbuttons { position: absolute; display: flex; gap: 8px; padding-bottom: 6px; }
+:is(.emby-scrollbuttons-button, .section-refresh-button, .section-configure-button):not(#x#y) { width: 38px; height: 34px; padding: 0 !important; display: inline-flex; align-items: center; justify-content: center; }
+.emby-scrollbuttons-button[disabled]:not(#x#y) { box-shadow: none !important; translate: 0 3px; opacity: 0.35; }
+.emby-scroller { padding-top: 14px !important; padding-bottom: 16px !important; margin-top: -8px !important; margin-bottom: -10px !important; }
+.layout-desktop .detailPageSecondaryContainer .emby-scroller { margin-left: calc(-1 * var(--k-gutter)) !important; padding-left: var(--k-gutter) !important; }
+
+/* ───────── Cards are stickers ───────── */
+.card, .card:not(.show-animation) { contain: layout style; }
+.cardBox, .cardScalable { contain: none; }
+.cardScalable { border-radius: 12px; box-shadow: 0 0 0 2px var(--k-rule), 5px 6px 0 1px var(--k-drop); transition: transform 0.22s var(--k-ease), box-shadow 0.22s var(--k-ease); }
+.cardImageContainer, .cardContent, .cardPadder, .cardOverlayContainer, .blurhash-canvas, .cardImage, .cardImageContainer img { border-radius: 11px !important; }
+.cardBox:not(.visualCardBox) .cardPadder { background-color: var(--k-sunk) !important; box-shadow: none; }
+.cardPadder .cardImageIcon { color: var(--k-ink-3); }
+.cardTextStack, .cardBox > .cardText:first-of-type { margin-top: 0.75em; }
+.cardText, .cardTextCentered, .cardTextCentered > .textActionButton { text-align: start !important; }
+.cardText { padding-inline: 2px; color: var(--k-ink); }
+.cardText-first { font-weight: 700; font-size: 1em; }
+.cardText-secondary { font-size: 0.82em; color: var(--k-ink-2); }
+.textActionButton:hover { color: var(--k-blue); }
+@media (hover: hover) and (pointer: fine) {
+    .card-hoverable:hover { z-index: 3; position: relative; }
+    .card-hoverable:hover .cardScalable { transform: translate(-3px, -5px) rotate(-1.6deg); box-shadow: 0 0 0 2px var(--k-rule), 9px 11px 0 1px var(--k-drop); }
+    .card-hoverable:nth-child(even):hover .cardScalable { transform: translate(-3px, -5px) rotate(1.6deg); }
+}
+.cardOverlayContainer { background: linear-gradient(transparent 45%, rgb(18 22 27 / 0.8)) !important; transition: opacity 0.15s !important; }
+/* small keys on a poster */
+.cardOverlayButton-br { display: flex; justify-content: center; gap: 5px; left: 0; right: 0; padding: 0 5px 11px !important; box-sizing: border-box; }
+.cardOverlayButton:not(.cardOverlayFab-primary):not(#x) {
+    flex: 0 1 34px; min-width: 0; width: 34px; height: 30px; margin: 0 !important; padding: 0 !important; display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box;
+    background: var(--k-sheet) !important; color: var(--k-ink); border: 2px solid var(--k-rule) !important; border-radius: 8px !important; box-shadow: 0 4px 0 var(--k-edge) !important;
+    transition: translate 0.2s var(--k-ease), box-shadow 0.2s var(--k-ease), background 0.12s !important;
+}
+.cardOverlayButton:not(.cardOverlayFab-primary):hover:not(#x) { background: var(--k-blue-soft) !important; }
+.cardOverlayButton:not(.cardOverlayFab-primary):active:not(#x#y) { translate: 0 4px !important; box-shadow: none !important; transition: none !important; }
+.cardOverlayButton:not(.cardOverlayFab-primary) :is(.cardOverlayButtonIcon, .material-icons, svg):not(#x) { width: 18px; height: 18px; margin: 0; padding: 0; background: none !important; font-size: 18px !important; line-height: 18px; }
+.cardOverlayButton svg:has(path[d^="M9 16.17"]).MuiSvgIcon-colorError { color: var(--k-green); }
+.cardOverlayFab-primary:not(#x) { width: 56px !important; height: 50px !important; padding: 0 !important; margin: auto !important; inset: 0 !important; transform: none !important; font-size: 100% !important; display: flex !important; align-items: center; justify-content: center; }
+.cardOverlayFab-primary :is(.cardOverlayButtonIcon, .material-icons, svg):not(#x) { font-size: 30px !important; line-height: 30px; width: 30px !important; height: 30px !important; margin: 0; padding: 0; }
+
+.cardIndicators, .listItemIndicators { top: 7px !important; right: 7px !important; gap: 5px; }
+.indicator.playedIndicator, .indicator.countIndicator {
+    min-width: 26px; width: auto; height: 24px; padding: 0 6px; box-sizing: border-box; border: 2px solid var(--k-line); border-radius: 7px;
+    background: var(--k-amber) !important; color: #12161b !important; font-size: 12px; font-weight: 700; box-shadow: 0 2px 0 var(--k-line);
+    display: flex; align-items: center; justify-content: center;
+}
+.indicator.playedIndicator { padding: 0; background: #2fbf74 !important; }
+.playedIndicator .indicatorIcon, .playedIndicator svg { font-size: 16px !important; width: 16px; height: 16px; fill: currentColor; }
+.innerCardFooter { background: none; }
+.itemProgressBar { height: 9px !important; border: 2px solid var(--k-line); border-radius: 5px; background: #fbfcfc !important; overflow: hidden; box-sizing: border-box; }
+.innerCardFooter .itemProgressBar { margin: 0 9px 9px; }
+.itemProgressBarForeground { background: #4b4bf5 !important; border-radius: 0; }
+
+@media (min-width: 1200px) { [data-section-id="continueWatchingAndNextUp"] .overflowBackdropCard { width: 23.35vw !important; } }
+
+/* libraries: wide tiles with a label stuck on */
+[data-section-id="my-media"] .itemsContainer { display: flex !important; width: auto !important; margin-right: -1.15em; }
+[data-section-id="my-media"] .card { flex: 1 1 0; width: auto !important; min-width: 220px; }
+[data-section-id="my-media"] .cardPadder { padding-bottom: 0 !important; height: clamp(96px, 15vh, 160px); }
+[data-section-id="my-media"] :is(.cardTextStack, .cardBox > .cardText) { display: none; }
+[data-section-id="my-media"] .cardBox { margin-bottom: 0.6em !important; }
+[data-section-id="my-media"] :is(.sectionTitleContainer, .emby-scrollbuttons) { display: none !important; }
+[data-section-id="my-media"] .card .cardContent:not(#x) {
+    --colorOverlayMoviesCover: #fff; --colorOverlayTvshowsCover: #fff; --colorOverlayBoxsetsCover: #fff;
+    background-color: #fff !important; filter: none !important; background-position: 50% 28% !important; justify-content: flex-start; align-items: flex-end;
+}
+[data-section-id="my-media"] .card .cardContent:not(#x)::before {
+    font-family: var(--k-sticker) !important; font-size: 1.2rem !important; font-weight: 800 !important; line-height: 1.1; text-align: start !important;
+    left: 14px; bottom: 14px; width: auto !important; padding: 8px 14px 5px; z-index: 1;
+    background: var(--k-sheet); color: var(--k-ink) !important; border: 2px solid var(--k-rule); border-radius: 9px; box-shadow: 0 3px 0 var(--k-edge); text-shadow: none;
+}
+
+/* ───────── Home: the big panel ───────── */
+.spotlight-section { contain: none !important; margin: 1rem 0 !important; width: 100% !important; padding: 0 var(--k-gutter) !important; box-sizing: border-box; }
+.spotlight-section[data-order="0"] { padding: 0 var(--k-gutter) !important; margin: 0 0 6px !important; position: relative; z-index: 0; }
+.spotlight-banner-container, .spotlight-items-container, .spotlight-item { border: 0 !important; box-shadow: none !important; outline: 0 !important; }
+.spotlight-section .spotlight-banner-container { height: 56vh !important; overflow: visible !important; border-radius: 18px; border: 3px solid var(--k-rule) !important; box-shadow: 8px 9px 0 var(--k-drop) !important; background: var(--k-sunk); box-sizing: border-box; }
+.spotlight-section[data-order="0"] .spotlight-banner-container { height: min(70vh, 46vw) !important; }
+.spotlight-items-container { border-radius: 15px !important; overflow: hidden; }
+.spotlight-item :is(.spotlight-background-single, .spotlight-background-dual) { height: 100% !important; transform: none !important; border-radius: 0; -webkit-mask-image: none; mask-image: none; }
+.spotlight-item .spotlight-background-single img { object-position: 50% 22%; }
+.spotlight-item::before, .spotlight-item::after, .spotlight-background-single::before, .spotlight-background-single::after, .spotlight-background-dual::before, .spotlight-background-dual::after { display: none !important; }
+
+/* a caption box, like the corner of a comic panel; the logo is stuck on above it */
+.spotlight-overlay:not(#x), .spotlight-overlay.has-title:not(#x) {
+    display: flex !important; flex-direction: column; justify-content: flex-end; gap: 14px;
+    position: absolute; inset: auto auto 24px 24px; height: auto !important; width: min(46%, 620px) !important; box-sizing: border-box;
+    padding: 18px 20px 20px !important; overflow: visible !important;
+    background: var(--k-sheet) !important; color: var(--k-ink) !important; border: 2px solid var(--k-rule); border-radius: 14px; box-shadow: 5px 6px 0 rgb(39 48 59 / 0.35);
+}
+.spotlight-overlay .spotlight-logo-section:not(#x) { position: absolute; left: 4px; right: 0; bottom: calc(100% + 18px); top: auto; width: min(100%, 470px); height: clamp(84px, 17vh, 170px); margin: 0 !important; }
+.spotlight-overlay > :not(.spotlight-logo-section) { flex: none; }
+.spotlight-item-logo, .itemDetailPage .detailLogo:not(#x) { filter: drop-shadow(0.8px 0 0 var(--k-line)) drop-shadow(-0.8px 0 0 var(--k-line)) drop-shadow(0 0.8px 0 var(--k-line)) drop-shadow(0 -0.8px 0 var(--k-line)) drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(3px 4px 0 rgb(39 48 59 / 0.55)); background-position: left bottom !important; }
+.spotlight-item-title { position: absolute; bottom: 0; margin: 0 !important; font-size: clamp(2rem, 3.6vw, 3.8rem) !important; line-height: 0.98; color: #fff !important; -webkit-text-stroke: 9px var(--k-line); paint-order: stroke fill; }
+.spotlight-metadata-row { gap: 4px 0 !important; opacity: 1 !important; color: var(--k-ink) !important; font-size: 14px !important; }
+.spotlight-section .spotlight-metadata-row .sectionTabs, .spotlight-section .spotlight-metadata-row .sectionTabs .emby-tab-button {
+    background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; letter-spacing: 0 !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+    color: inherit !important; font-size: inherit !important; font-weight: 600 !important; min-height: 0 !important; height: auto !important;
+}
+.spotlight-metadata-row .emby-tab-button[data-icon]::before, .spotlight-metadata-row [data-icon] .spotlight-truncated-list-label { display: none !important; }
+.spotlight-metadata-row > .sectionTabs { display: inline-flex; align-items: center; overflow: visible !important; }
+.spotlight-metadata-row > .sectionTabs + .sectionTabs::before { content: ""; width: 5px; height: 5px; margin: 0 10px; border-radius: 50%; background: var(--k-blue); }
+.spotlight-credits-row { margin-top: 5px; color: var(--k-ink-2) !important; font-size: 12.5px !important; }
+.spotlight-section :is(.spotlight-genre-link, .spotlight-person-link, .spotlight-studio-link) { text-decoration: none !important; color: inherit !important; }
+.spotlight-section :is(.spotlight-genre-link, .spotlight-person-link, .spotlight-studio-link):hover { color: var(--k-blue) !important; }
+.spotlight-list-separator { margin: 0 5px !important; opacity: 0.6; }
+.spotlight-overview { margin: 0 !important; font-size: 15.5px !important; line-height: 1.5 !important; color: var(--k-ink) !important; display: -webkit-box !important; -webkit-box-orient: vertical; -webkit-line-clamp: 3 !important; overflow: hidden; }
+.spotlight-overlay * { text-shadow: none !important; }
+.spotlight-buttons-container { gap: 12px; align-items: center; margin: 0 !important; font-size: 100% !important; }
+.spotlight-buttons-container :is(.spotlight-rating-container, .starRatingContainer):not(#x) { background: none !important; border: 0 !important; box-shadow: none !important; margin: 0 0 0 4px !important; padding: 0 !important; font-size: 17px; font-weight: 750; color: var(--k-ink) !important; gap: 4px; width: auto !important; }
+.spotlight-tagline:not(#x) { display: none !important; }
+.spotlight-nav-container, .spotlight-nav-buttons-container { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; }
+.spotlight-nav-container, .spotlight-nav-buttons-container { overflow: visible !important; }
+.spotlight-nav-buttons-container { display: flex; gap: 10px; }
+.spotlight-header-container, .spotlight-header-container .section-controls { align-items: center; overflow: visible !important; }
+.spotlight-header-container :is(.section-refresh-button, .section-configure-button):not(#x#y) { width: 44px; height: 40px; margin: 0 10px 0 0 !important; }
+:is(.spotlight-section, .verticalSection):hover :is(.section-refresh-button, .section-configure-button):not(#x) { opacity: 1 !important; }
+.spotlight-nav-button:not(#x) { width: 44px !important; height: 40px !important; }
+.spotlight-section[data-order="0"][data-hide-section-name="true"] .spotlight-header-container { top: auto !important; bottom: 26px; left: auto !important; right: 22px !important; width: auto !important; }
+.spotlight-section:not([data-order="0"][data-hide-section-name="true"]) .spotlight-header-container { top: 18px !important; bottom: auto !important; left: 20px !important; right: 20px !important; width: auto !important; display: flex; justify-content: space-between; align-items: center; }
+.spotlight-section-title, .spotlight-section-title .emby-tab-button { background: none !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+.spotlight-section-title .emby-tab-button:not(#x) { font-size: 1.2rem !important; background: var(--k-amber) !important; color: #12161b !important; border: 2px solid var(--k-line) !important; border-radius: 9px !important; padding: 8px 14px 5px !important; letter-spacing: 0 !important; line-height: 1.1; min-height: 0 !important; height: auto !important; text-shadow: none !important; }
+.spotlight-overview-tooltip, .spotlight-truncated-list-tooltip { background: var(--k-sheet) !important; color: var(--k-ink) !important; border: 2px solid var(--k-rule) !important; border-radius: 12px !important; box-shadow: 5px 6px 0 var(--k-drop) !important; }
+.spotlight-item[data-active="true"] .spotlight-overlay { animation: k-in 0.4s 0.35s var(--k-ease) backwards; }
+.spotlight-item[data-fade-out="true"] .spotlight-overlay { animation: k-out 0.2s ease-in both; }
+@keyframes k-in { from { opacity: 0; transform: translateY(14px); } }
+@keyframes k-out { to { opacity: 0; } }

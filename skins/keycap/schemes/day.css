@@ -1,0 +1,3 @@
+/* Keycap in daylight. keycap.css is already the light version, so this changes nothing:
+   KefinTweaks always applies a skin's first colour scheme, so light needs an entry of its own. */
+:root { --k-scheme: day; }
