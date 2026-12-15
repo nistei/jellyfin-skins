@@ -193,5 +193,19 @@ header.MuiAppBar-root [data-kefin-desktop-hamburger] .MuiTouchRipple-root { disp
 .userPreferencesPage a.listItem-border:is(:hover, :focus-visible) .listItem::after { color: var(--k-blue); }
 .userPreferencesPage a.listItem-border:is(:hover, :focus-visible) + a.listItem-border, .userPreferencesPage a.listItem-border:is(:hover, :focus-visible) { border-top-color: transparent !important; }
 .userPreferencesPage a.listItem-border:active .listItem { background: var(--k-blue); color: var(--k-on-blue); }
-.userPreferencesPage a.listItem-border:active :is(.listItemIcon, .listItem::after) { color: var(--k-on-blue) !important; }
+.userPreferencesPage a.listItem-border:active .listItemIcon, .userPreferencesPage a.listItem-border:active .listItem::after { color: var(--k-on-blue) !important; }
 .userPreferencesPage :is(.btnLogout, .lnkSignout) { margin-top: 8px; }
+
+/* an empty select keeps its height, the same as a text field */
+select.emby-select-withcolor:not([multiple], [size]) { min-height: calc(2.5em + 6.25px); }
+
+/* ───────── Metadata manager ───────── */
+.metadataEditorPage .jstree-wholerow:is(.jstree-wholerow-hovered) { background: var(--k-blue-soft) !important; }
+.metadataEditorPage .jstree-wholerow.jstree-wholerow-clicked { background: var(--k-blue) !important; }
+.metadataEditorPage .jstree-wholerow-clicked + .jstree-ocl, .metadataEditorPage .jstree-anchor.jstree-clicked, .metadataEditorPage .jstree-anchor.jstree-clicked .metadataSidebarIcon { color: var(--k-on-blue) !important; }
+.metadataEditorPage .jstree-anchor.jstree-hovered { background: none !important; }
+.metadataEditorPage .editPageSidebar { border-color: var(--k-rule) !important; }
+.button-accent-flat:not(#x), .button-accent-flat:not(#x) .material-icons { color: var(--k-blue) !important; }
+.editableListviewContainer .paperList:not(#k#k), .metadataEditorPage .paperList:not(#k#k) { background: var(--k-sheet) !important; border: 2px solid var(--k-rule); border-radius: 12px; }
+.editableListviewContainer .listItemIcon, .metadataEditorPage .paperList .listItemIcon { background: var(--k-blue-soft) !important; color: var(--k-blue) !important; }
+.metadataEditorPage .paperList:not(:has(.listItem)) { display: none; }
