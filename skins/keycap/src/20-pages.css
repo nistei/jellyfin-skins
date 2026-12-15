@@ -208,6 +208,8 @@ body:has(.dashboard-appBar) :is(.MuiCard-root, .MuiPaper-elevation1:not(.MuiPopo
 /* ───────── Player ───────── */
 .videoOsdBottom { background: linear-gradient(0deg, rgb(13 16 23 / 0.92), rgb(13 16 23 / 0.55) 45%, transparent) !important; padding-top: 10em; padding-bottom: 1.6em; color: #fff; }
 .osdControls { padding: 0 var(--k-gutter); }
+/* over the player the app bar is left empty, 0px tall: without this its rule runs across the video */
+header.MuiAppBar-root:not(:has(> *)):not(#x) { border-bottom: 0 !important; }
 .skinHeader-withBackground.osdHeader { background: linear-gradient(180deg, rgb(13 16 23 / 0.8), transparent) !important; color: #fff; }
 .osdTitle { font-size: 1.9rem; margin: 0; color: #fff; }
 .osdTextContainer, .osdSecondaryMediaInfo { padding-left: 0 !important; color: #fff; }

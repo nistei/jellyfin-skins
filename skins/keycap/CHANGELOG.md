@@ -1,5 +1,9 @@
 # Keycap changelog
 
+## 1.0.3
+
+- Video player: no more line across the top of the video while the controls show.
+
 ## 1.0.2
 
 - Title logos in the spotlight are no longer cut off at their edges.
