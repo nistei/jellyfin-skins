@@ -1,5 +1,9 @@
 # Keycap changelog
 
+## 1.0.2
+
+- Title logos in the spotlight are no longer cut off at their edges.
+
 ## 1.0.1
 
 - Phones: the version, audio and subtitle lists open again.

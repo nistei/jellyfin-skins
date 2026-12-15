@@ -271,6 +271,8 @@ header .MuiButtonGroup-root .MuiButton-root:only-child:not(#x#y) { border-radius
 }
 .spotlight-overlay .spotlight-logo-section:not(#x) { position: absolute; left: 4px; right: 0; bottom: calc(100% + 18px); top: auto; width: min(100%, 470px); height: clamp(84px, 17vh, 170px); margin: 0 !important; }
 .spotlight-overlay > :not(.spotlight-logo-section) { flex: none; }
+/* the logo's ink outline reaches past its box: KefinTweaks clips that box, which cut wide and tall logos */
+.spotlight-overlay .spotlight-logo-section:not(#x#y) { overflow: visible !important; }
 .spotlight-item-logo, .itemDetailPage .detailLogo:not(#x) { filter: drop-shadow(0.8px 0 0 var(--k-line)) drop-shadow(-0.8px 0 0 var(--k-line)) drop-shadow(0 0.8px 0 var(--k-line)) drop-shadow(0 -0.8px 0 var(--k-line)) drop-shadow(2px 0 0 #fff) drop-shadow(-2px 0 0 #fff) drop-shadow(0 2px 0 #fff) drop-shadow(0 -2px 0 #fff) drop-shadow(3px 4px 0 rgb(39 48 59 / 0.55)); background-position: left bottom !important; }
 .spotlight-item-title { position: absolute; bottom: 0; margin: 0 !important; font-size: clamp(2rem, 3.6vw, 3.8rem) !important; line-height: 0.98; color: #fff !important; -webkit-text-stroke: 9px var(--k-line); paint-order: stroke fill; }
 .spotlight-metadata-row { gap: 4px 0 !important; opacity: 1 !important; color: var(--k-ink) !important; font-size: 14px !important; }
