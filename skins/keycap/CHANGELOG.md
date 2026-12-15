@@ -3,6 +3,7 @@
 ## 1.0.2
 
 - Title logos in the spotlight are no longer cut off at their edges.
+- KefinTweaks Games: the game list, Movie LUT and 3x3 pages use the skin's colours in Day and Night.
 
 ## 1.0.1
 

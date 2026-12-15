@@ -139,3 +139,42 @@ header.MuiAppBar-root [data-kefin-desktop-hamburger] .MuiTouchRipple-root { disp
 
 /* the home page without a spotlight on top */
 .homeSectionsContainer > .verticalSection:first-child { margin-top: 22px; }
+
+/* ───────── KefinTweaks Games: its pages bring their own dark colours ───────── */
+.kefin-custom-page-games {
+    --kefin-games-card: var(--k-sheet); --kefin-games-text: var(--k-ink); --kefin-games-muted: var(--k-ink-2);
+    --kefin-games-accent: var(--k-blue); --kefin-games-border: var(--k-rule); color: var(--k-ink) !important;
+}
+.kefin-custom-page-games h1, :is(.kefin-custom-page-movielut .mlut-header h1, .kefin-custom-page-3x3 #header span) { color: var(--k-ink) !important; }
+.kefin-custom-page-games .kefin-games-list a {
+    border: 2px solid var(--k-rule); border-radius: 14px; box-shadow: 5px 6px 0 var(--k-drop); transition: translate 0.12s var(--k-ease), box-shadow 0.12s var(--k-ease);
+}
+.kefin-custom-page-games .kefin-games-list a:is(:hover, :focus-visible) { border-color: var(--k-rule); background: var(--k-blue-soft); transform: none; translate: 0 -2px; box-shadow: 6px 8px 0 var(--k-drop); }
+.kefin-custom-page-games .kefin-games-list a:active { translate: 4px 5px; box-shadow: 1px 1px 0 var(--k-drop); }
+
+.kefin-custom-page-movielut { --mlut-bg: transparent; --mlut-card: var(--k-sheet); --mlut-text: var(--k-ink); --mlut-muted: var(--k-ink-2); --mlut-border: var(--k-rule); color: var(--k-ink) !important; }
+.kefin-custom-page-movielut :is(.mlut-scorebar, .mlut-status[data-tone="muted"], .mlut-footer) { color: var(--k-ink-2) !important; }
+.kefin-custom-page-movielut .mlut-scorebar strong { color: var(--k-ink) !important; }
+.kefin-custom-page-movielut .mlut-status[data-tone="error"] { color: var(--k-red) !important; }
+.kefin-custom-page-movielut .mlut-status[data-tone="ok"] { color: var(--k-green) !important; }
+.kefin-custom-page-movielut .mlut-card { border: 2px solid var(--k-rule); box-shadow: 6px 7px 0 var(--k-drop); }
+.kefin-custom-page-movielut .mlut-nav-btn { background: var(--k-sheet) !important; color: var(--k-ink) !important; border: 2px solid var(--k-rule) !important; box-shadow: 0 4px 0 var(--k-edge); }
+.kefin-custom-page-movielut .mlut-nav-btn:active { translate: 0 4px; box-shadow: none; }
+.kefin-custom-page-movielut .mlut-footer a { color: var(--k-blue) !important; }
+
+.kefin-custom-page-3x3 #header { border-bottom: 2px solid var(--k-rule) !important; }
+.kefin-custom-page-3x3 :is(.quiz-rules, .modal-content, #quizHiscoresContainer, .hiscores-table, .guesses-list) { background: var(--k-sheet) !important; color: var(--k-ink) !important; border: 2px solid var(--k-rule) !important; border-radius: 14px; box-shadow: 5px 6px 0 var(--k-drop); }
+.kefin-custom-page-3x3 :is(.quiz-rules h3, .stat-value, .guess-number, .guess-points, #quizScoreDisplay, .points-animation) { color: var(--k-blue) !important; }
+.kefin-custom-page-3x3 :is(.quiz-rules li, .input-label, .stat-label, .modal-message, .guess-movie, #quizLoading, .hiscores-table :is(th, td)) { color: var(--k-ink) !important; }
+.kefin-custom-page-3x3 .quiz-rules li::before { color: var(--k-blue) !important; }
+.kefin-custom-page-3x3 :is(.hiscores-table thead, .quiz-image-container) { background: var(--k-sunk) !important; }
+.kefin-custom-page-3x3 .hiscores-table tbody tr:hover { background: var(--k-blue-soft) !important; }
+.kefin-custom-page-3x3 #quizGuess { background: var(--k-sheet) !important; color: var(--k-ink) !important; border: 2px solid var(--k-rule) !important; }
+.kefin-custom-page-3x3 #quizGuess:focus { border-color: var(--k-blue) !important; }
+.kefin-custom-page-3x3 :is(.control-button, .start-button, .modal-button) { border: 2px solid var(--k-rule) !important; border-radius: 12px !important; background: var(--k-sheet) !important; color: var(--k-ink) !important; box-shadow: 0 5px 0 var(--k-edge) !important; transform: none !important; }
+.kefin-custom-page-3x3 :is(.start-button, .modal-button) { background: var(--k-blue) !important; color: var(--k-on-blue) !important; border-color: var(--k-blue-edge) !important; box-shadow: 0 5px 0 var(--k-blue-edge) !important; }
+.kefin-custom-page-3x3 :is(.control-button, .start-button, .modal-button):hover:not(:disabled) { filter: none; translate: 0 -1px; }
+.kefin-custom-page-3x3 :is(.control-button, .start-button, .modal-button):active:not(:disabled) { translate: 0 5px; box-shadow: none !important; }
+.kefin-custom-page-3x3 .control-button:disabled { opacity: 0.5; }
+.kefin-custom-page-3x3 :is(.modal-header, .hiscores-header) { background: var(--k-blue) !important; color: var(--k-on-blue) !important; }
+.kefin-custom-page-3x3 .modal { background: rgb(var(--k-paper-rgb) / 0.7) !important; }
