@@ -178,3 +178,20 @@ header.MuiAppBar-root [data-kefin-desktop-hamburger] .MuiTouchRipple-root { disp
 .kefin-custom-page-3x3 .control-button:disabled { opacity: 0.5; }
 .kefin-custom-page-3x3 :is(.modal-header, .hiscores-header) { background: var(--k-blue) !important; color: var(--k-on-blue) !important; }
 .kefin-custom-page-3x3 .modal { background: rgb(var(--k-paper-rgb) / 0.7) !important; }
+
+/* ───────── My preferences: each group a sheet of rows ───────── */
+.userPreferencesPage .readOnlyContent { max-width: 46rem; }
+.userPreferencesPage .readOnlyContent > .verticalSection:not(.hide) { background: var(--k-sheet); border: 2px solid var(--k-rule); border-radius: 14px; box-shadow: 5px 6px 0 var(--k-drop); padding: 14px 10px 10px; margin-bottom: 28px; }
+.userPreferencesPage .readOnlyContent > .verticalSection > .sectionTitle { margin: 0 0 6px !important; padding: 0 10px !important; font-size: 1.15rem; color: var(--k-ink); }
+.userPreferencesPage a.listItem-border { border: 0 !important; border-top: 2px dashed var(--k-hair) !important; border-radius: 0; background: none !important; }
+.userPreferencesPage .sectionTitle + a.listItem-border { border-top: 0 !important; }
+.userPreferencesPage a.listItem-border .listItem { gap: 4px; padding: 11px 12px !important; border-radius: 10px; color: var(--k-ink); }
+.userPreferencesPage a.listItem-border .listItem::after { content: "chevron_right"; font-family: "Material Icons" !important; font-size: 22px; line-height: 1; margin-inline-start: auto; color: var(--k-ink-3); }
+.userPreferencesPage a.listItem-border .listItemIcon { color: var(--k-blue) !important; background: none !important; }
+.userPreferencesPage a.listItem-border .listItemBodyText { font-weight: 600; font-size: 1rem; }
+.userPreferencesPage a.listItem-border:is(:hover, :focus-visible) .listItem { background: var(--k-blue-soft); }
+.userPreferencesPage a.listItem-border:is(:hover, :focus-visible) .listItem::after { color: var(--k-blue); }
+.userPreferencesPage a.listItem-border:is(:hover, :focus-visible) + a.listItem-border, .userPreferencesPage a.listItem-border:is(:hover, :focus-visible) { border-top-color: transparent !important; }
+.userPreferencesPage a.listItem-border:active .listItem { background: var(--k-blue); color: var(--k-on-blue); }
+.userPreferencesPage a.listItem-border:active :is(.listItemIcon, .listItem::after) { color: var(--k-on-blue) !important; }
+.userPreferencesPage :is(.btnLogout, .lnkSignout) { margin-top: 8px; }
