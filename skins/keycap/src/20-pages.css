@@ -135,6 +135,7 @@
 .trackSelections .detailTrackSelect { padding: 0 38px 0 13px !important; }
 select:is(.emby-select-withcolor, .detailTrackSelect):not([disabled]) { box-shadow: 0 3px 0 var(--k-edge) !important; font-weight: 600; cursor: pointer; }
 select:is(.emby-select-withcolor, .detailTrackSelect):not([disabled]):active { translate: 0 3px; box-shadow: none !important; }
+select:is(.emby-select-withcolor, .detailTrackSelect):not([disabled]):active + .selectArrowContainer { translate: 0 3px; }
 select:is(.emby-select-withcolor, .detailTrackSelect):not([disabled]):hover { background: var(--k-blue-soft) !important; }
 .trackSelections .detailTrackSelect[disabled] { background: none !important; border-color: transparent !important; box-shadow: none !important; color: var(--k-ink-2) !important; opacity: 1; }
 :is(input.emby-input, .emby-textarea, .MuiFilledInput-root):is(:focus, .Mui-focused):not(#x) { border-color: var(--k-blue) !important; box-shadow: 0 0 0 3px var(--k-blue-soft) !important; outline: none !important; }

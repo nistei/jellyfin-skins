@@ -87,7 +87,7 @@ html body :is(.sectionTitle, .sectionTitle *, .itemName, .itemName *, .parentNam
 /* the cartoon face is only for what is stuck onto a picture */
 html body :is(.spotlight-item-title, .spotlight-section-title *):not(.material-icons, [class*="material-icons"], .k-none #x #y #z) { font-family: var(--k-sticker) !important; letter-spacing: 0; }
 /* small facts are typed, like the label on a key */
-html body :is(.cardText-secondary, .cardText-secondary *, .itemMiscInfo, .itemMiscInfo *, .spotlight-metadata-row *, .indicator, .indicator *, .listItemMediaInfo, .listItemMediaInfo *, .selectLabel, .detailsGroupItem .label, .startTimeText, .endTimeText, .MuiChip-label, .kefinTweaks-breadcrumbs-wrapper *, .alphaPicker button):not(.material-icons, [class*="material-icons"], [class*="MuiSvgIcon"], .k-none #x #y) { font-family: var(--k-mono) !important; }
+html body :is(.cardText-secondary, .cardText-secondary *, .itemMiscInfo, .itemMiscInfo *, .spotlight-metadata-row *, .indicator, .indicator *, .listItemMediaInfo, .listItemMediaInfo *, .trackSelections .selectLabel, .detailsGroupItem .label, .startTimeText, .endTimeText, .MuiChip-label, .kefinTweaks-breadcrumbs-wrapper *, .alphaPicker button):not(.material-icons, [class*="material-icons"], [class*="MuiSvgIcon"], .k-none #x #y) { font-family: var(--k-mono) !important; }
 
 /* ───────── Paper ───────── */
 .backgroundContainer { background: var(--k-dots), var(--k-paper) !important; }

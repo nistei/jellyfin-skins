@@ -1,5 +1,18 @@
 # Keycap changelog
 
+## 1.0.4
+
+- Selecting several items: picked posters are pressed down with a blue outline, the checkboxes are small keys, and the bar at the top matches the page.
+- The arrow of a select moves down with it when pressed.
+- Confirmation dialogs look like the other dialogs, with Delete in red.
+- Metadata dialog: the form no longer shows through behind the buttons.
+- Subtitle settings: the preview shows the chosen text colour.
+- Watchlist: the title and the buttons line up with the rows, and refresh is a key like its neighbours.
+- Suggestions: the arrows sit level with the row's title, and recently added shows have a proper title.
+- Image editor: white and black logos are both visible.
+- Labels above selects use the same font as those above text fields.
+- Dashboard: checkboxes, the switch above the activity list, user and device cards and headings match the rest. The profile picture has a frame.
+
 ## 1.0.3
 
 - Video player: no more line across the top of the video while the controls show.

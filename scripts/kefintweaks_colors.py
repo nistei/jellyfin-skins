@@ -109,7 +109,7 @@ SC=':is(.page, .dialog, [class*="modal"], [class*="kefin"], [id*="kefin"], [clas
 P=';'
 inline=f"""/* the same colours written straight into its elements */
 {SC} :is({both('color: @',('0.5','0.6','0.7'))}, [style*="color: #ccc"]):not([style*="-color: rgba(255"]) {{ color: var(--k-ink-2) !important; }}
-{SC} :is({both('color: @',('0.8','0.9'))}, [style*="color: white"], [style*="color: #fff"], [style*="color: rgb(255, 255, 255)"]):not([style*="-color: rgba(255"], [style*="background: #4CAF50"], [style*="background: #f"], [style*="background: rgb(2"]) {{ color: var(--k-ink) !important; }}
+{SC} :is({both('color: @',('0.8','0.9'))}, [style*="color: white"], [style*="color: #fff"], [style*="color: rgb(255, 255, 255)"]):not([style*="-color: rgba(255"], [style*="background: #4CAF50"], [style*="background: #f"], [style*="background: rgb(2"], .subtitleappearance-preview-text) {{ color: var(--k-ink) !important; }}
 {both('border: 1px solid @',('',))}, {both('border-top: 1px solid @',('',))}, {both('border-bottom: 1px solid @',('',))}, [style*="border:1px solid rgba(255,255,255"], [style*="border-bottom:1px solid rgba(255,255,255"] {{ border-color: var(--k-hair) !important; }}
 {both('background: @',('0.0',))} {{ background: rgb(from var(--k-ink) r g b / 0.04) !important; }}
 {both('background: @',('0.1',))} {{ background: var(--k-sheet) !important; }}
